@@ -1,0 +1,22 @@
+{
+  "name": "linklens-root",
+  "version": "1.0.0",
+  "description": "LinkLens URL Shortener on Cloudflare",
+  "type": "module",
+  "scripts": {
+    "dev:backend": "wrangler dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm run build:frontend",
+    "db:migrate:local": "wrangler d1 migrations apply linklens-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply linklens-db --remote"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260626.1",
+    "typescript": "^6.0.3",
+    "wrangler": "^4.105.0"
+  },
+  "dependencies": {
+    "hono": "^4.12.27"
+  }
+}
