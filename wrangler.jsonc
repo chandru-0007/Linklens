@@ -16,13 +16,13 @@
     {
       "binding": "DB",
       "database_name": "linklens-db",
-      "database_id": "00000000-0000-0000-0000-000000000000"
+      "database_id": "1cf62acb-d0dd-46ce-bc79-dfd05be9d470"
     }
   ],
   "kv_namespaces": [
     {
       "binding": "RATE_LIMIT_KV",
-      "id": "00000000-0000-0000-0000-000000000000"
+      "id": "8c5e319df87a47a5a473a5bb8259b7a1"
     }
   ]
 }

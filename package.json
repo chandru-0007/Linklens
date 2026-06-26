@@ -8,6 +8,7 @@
     "dev:frontend": "npm --prefix frontend run dev",
     "build:frontend": "npm --prefix frontend run build",
     "build": "npm run build:frontend",
+    "postinstall": "npm install --prefix frontend && npm run build:frontend",
     "db:migrate:local": "wrangler d1 migrations apply linklens-db --local",
     "db:migrate:remote": "wrangler d1 migrations apply linklens-db --remote"
   },
